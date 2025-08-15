@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blissful Bites</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="assets/svg/logo.svg" alt="Blissful Bites Logo" class="logo">
+        <h1>Blissful Bites</h1>
+        <p class="address">Jl. Bersama ke arah yang lebih baik baik RT 00 RW 01</p>
+    </header>
+
+    <section class="slider">
+        <h2>Produk Terlaris</h2>
+        <div class="slides">
+            <article class="slide">
+                <img src="assets/svg/mochi-strawberry.svg" alt="Mochi Strawberry">
+                <h3>Mochi Strawberry</h3>
+                <p>Rp 15.000</p>
+                <button onclick="addToCart('Mochi Strawberry')">Tambah ke Keranjang</button>
+            </article>
+            <article class="slide">
+                <img src="assets/svg/cupcake-choco.svg" alt="Cupcake Coklat">
+                <h3>Cupcake Coklat</h3>
+                <p>Rp 20.000</p>
+                <button onclick="addToCart('Cupcake Coklat')">Tambah ke Keranjang</button>
+            </article>
+            <article class="slide">
+                <img src="assets/svg/cookie-matcha.svg" alt="Cookie Matcha">
+                <h3>Cookie Matcha</h3>
+                <p>Rp 12.000</p>
+                <button onclick="addToCart('Cookie Matcha')">Tambah ke Keranjang</button>
+            </article>
+            <article class="slide">
+                <img src="assets/svg/rollcake-berry.svg" alt="Roll Cake Berry">
+                <h3>Roll Cake Berry</h3>
+                <p>Rp 25.000</p>
+                <button onclick="addToCart('Roll Cake Berry')">Tambah ke Keranjang</button>
+            </article>
+            <article class="slide">
+                <img src="assets/svg/cheesecake.svg" alt="Cheesecake">
+                <h3>Cheesecake</h3>
+                <p>Rp 30.000</p>
+                <button onclick="addToCart('Cheesecake')">Tambah ke Keranjang</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Testimoni Pelanggan</h2>
+        <div class="testimonial">
+            <img src="assets/svg/ava-1.svg" alt="Customer 1">
+            <p>"Kuenya enak banget, pelayanan ramah!"</p>
+        </div>
+        <div class="testimonial">
+            <img src="assets/svg/ava-2.svg" alt="Customer 2">
+            <p>"Rasanya luar biasa, harga terjangkau."</p>
+        </div>
+        <div class="testimonial">
+            <img src="assets/svg/ava-3.svg" alt="Customer 3">
+            <p>"Pasti beli lagi, recommended!"</p>
+        </div>
+    </section>
+
+    <section class="feedback">
+        <h2>Kritik & Saran</h2>
+        <form onsubmit="sendFeedback(event)">
+            <textarea placeholder="Tulis kritik dan saran Anda..." required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <button onclick="checkout()">Checkout</button>
+        <p>&copy; 2025 Blissful Bites</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

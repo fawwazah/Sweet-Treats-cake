@@ -1,0 +1,51 @@
+:root {
+    --butter-yellow: #FFDFA0;
+    --colombia-blue: #B7DDE9;
+    --mauvelous: #EF98AA;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--butter-yellow);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+header {
+    text-align: center;
+    background: var(--colombia-blue);
+    padding: 20px;
+}
+.logo {
+    width: 80px;
+}
+.slider {
+    padding: 20px;
+    background: var(--mauvelous);
+}
+.slides {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+}
+.slide {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    min-width: 200px;
+    text-align: center;
+}
+.testimonials, .feedback {
+    padding: 20px;
+    background: var(--colombia-blue);
+}
+.testimonial {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+footer {
+    background: var(--mauvelous);
+    text-align: center;
+    padding: 15px;
+}
