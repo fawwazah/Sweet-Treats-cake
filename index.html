@@ -1,83 +1,221 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blissful Bites</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blissful Bites — Toko Kue</title>
+  <meta name="description" content="Blissful Bites — kue lucu, cantik, dan lezat. Pesan sekarang!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <img src="assets/svg/logo.svg" alt="Blissful Bites Logo" class="logo">
-        <h1>Blissful Bites</h1>
-        <p class="address">Jl. Bersama ke arah yang lebih baik baik RT 00 RW 01</p>
-    </header>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">
+        <img src="assets/svg/logo.svg" alt="Blissful Bites logo" width="36" height="36">
+        <span>Blissful Bites</span>
+      </a>
+      <nav class="menu">
+        <a href="#terlaris">Terlaris</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak" class="btn btn-ghost">Kontak</a>
+        <button class="btn btn-primary open-cart" aria-label="Buka Keranjang">Keranjang <span class="cart-badge" aria-live="polite">0</span></button>
+      </nav>
+    </div>
+  </header>
 
-    <section class="slider">
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Kue lucu yang bikin <span class="highlight">hepi</span> ✨</h1>
+        <p>Nikmati mochi, cupcake, dan cookies buatan kami—lembut, fresh, dan aesthetic untuk setiap momen manis.</p>
+        <div class="cta">
+          <a href="#terlaris" class="btn btn-primary">Lihat Terlaris</a>
+          <a href="#kritik-saran" class="btn btn-ghost">Kritik & Saran</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/svg/hero-mascot.svg" alt="" />
+      </div>
+      <div class="bg-blob blob-1"></div>
+      <div class="bg-blob blob-2"></div>
+    </section>
+
+    <section id="terlaris" class="container section">
+      <div class="section-head">
         <h2>Produk Terlaris</h2>
-        <div class="slides">
-            <article class="slide">
-                <img src="assets/svg/mochi-strawberry.svg" alt="Mochi Strawberry">
+        <p>Maksimal 5 item favorit customer, geser untuk melihat semuanya.</p>
+      </div>
+
+      <!-- PRODUCT SLIDER (MAX 5) -->
+      <div class="slider" data-autoplay="true" data-interval="3500">
+        <button class="slider-btn prev" aria-label="Sebelumnya" title="Sebelumnya">&#10094;</button>
+        <div class="slider-track" role="list">
+          <!-- Up to 5 slides -->
+          <article class="slide" role="listitem">
+            <div class="card">
+              <img src="assets/svg/mochi-strawberry.svg" alt="Mochi Stroberi" class="thumb">
+              <div class="card-body">
                 <h3>Mochi Strawberry</h3>
-                <p>Rp 15.000</p>
-                <button onclick="addToCart('Mochi Strawberry')">Tambah ke Keranjang</button>
-            </article>
-            <article class="slide">
-                <img src="assets/svg/cupcake-choco.svg" alt="Cupcake Coklat">
-                <h3>Cupcake Coklat</h3>
-                <p>Rp 20.000</p>
-                <button onclick="addToCart('Cupcake Coklat')">Tambah ke Keranjang</button>
-            </article>
-            <article class="slide">
-                <img src="assets/svg/cookie-matcha.svg" alt="Cookie Matcha">
+                <p>Isi selai stroberi segar, kulit mochi super lembut.</p>
+                <div class="price-row">
+                  <span class="price">Rp12.000</span>
+                  <button class="btn add-to-cart" data-name="Mochi Strawberry" data-price="12000">Tambah</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" role="listitem">
+            <div class="card">
+              <img src="assets/svg/cupcake-choco.svg" alt="Cupcake Cokelat" class="thumb">
+              <div class="card-body">
+                <h3>Cupcake Choco</h3>
+                <p>Cokelat premium dengan krim lembut—teman ngopi favorit.</p>
+                <div class="price-row">
+                  <span class="price">Rp15.000</span>
+                  <button class="btn add-to-cart" data-name="Cupcake Choco" data-price="15000">Tambah</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" role="listitem">
+            <div class="card">
+              <img src="assets/svg/cookie-matcha.svg" alt="Cookie Matcha" class="thumb">
+              <div class="card-body">
                 <h3>Cookie Matcha</h3>
-                <p>Rp 12.000</p>
-                <button onclick="addToCart('Cookie Matcha')">Tambah ke Keranjang</button>
-            </article>
-            <article class="slide">
-                <img src="assets/svg/rollcake-berry.svg" alt="Roll Cake Berry">
+                <p>Aroma matcha wangi dengan choco chips renyah.</p>
+                <div class="price-row">
+                  <span class="price">Rp10.000</span>
+                  <button class="btn add-to-cart" data-name="Cookie Matcha" data-price="10000">Tambah</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" role="listitem">
+            <div class="card">
+              <img src="assets/svg/rollcake-berry.svg" alt="Roll Cake Berry" class="thumb">
+              <div class="card-body">
                 <h3>Roll Cake Berry</h3>
-                <p>Rp 25.000</p>
-                <button onclick="addToCart('Roll Cake Berry')">Tambah ke Keranjang</button>
-            </article>
-            <article class="slide">
-                <img src="assets/svg/cheesecake.svg" alt="Cheesecake">
-                <h3>Cheesecake</h3>
-                <p>Rp 30.000</p>
-                <button onclick="addToCart('Cheesecake')">Tambah ke Keranjang</button>
-            </article>
+                <p>Fluffy & manis-asam seimbang dari buah berry.</p>
+                <div class="price-row">
+                  <span class="price">Rp22.000</span>
+                  <button class="btn add-to-cart" data-name="Roll Cake Berry" data-price="22000">Tambah</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="slide" role="listitem">
+            <div class="card">
+              <img src="assets/svg/cheesecake.svg" alt="Mini Cheesecake" class="thumb">
+              <div class="card-body">
+                <h3>Mini Cheesecake</h3>
+                <p>Cheese creamy, base biskuit gurih. Ukuran pas ngemil.</p>
+                <div class="price-row">
+                  <span class="price">Rp18.000</span>
+                  <button class="btn add-to-cart" data-name="Mini Cheesecake" data-price="18000">Tambah</button>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
+        <button class="slider-btn next" aria-label="Berikutnya" title="Berikutnya">&#10095;</button>
+        <div class="slider-dots" aria-label="Navigasi slide"></div>
+      </div>
+      <!-- END SLIDER -->
+
+      <div class="mini-note">Tip: bisa geser dengan mouse, sentuh, atau tombol panah di keyboard.</div>
     </section>
 
-    <section class="testimonials">
+    <section id="testimoni" class="container section testimonials">
+      <div class="section-head">
         <h2>Testimoni Pelanggan</h2>
-        <div class="testimonial">
-            <img src="assets/svg/ava-1.svg" alt="Customer 1">
-            <p>"Kuenya enak banget, pelayanan ramah!"</p>
-        </div>
-        <div class="testimonial">
-            <img src="assets/svg/ava-2.svg" alt="Customer 2">
-            <p>"Rasanya luar biasa, harga terjangkau."</p>
-        </div>
-        <div class="testimonial">
-            <img src="assets/svg/ava-3.svg" alt="Customer 3">
-            <p>"Pasti beli lagi, recommended!"</p>
-        </div>
+        <p>Beberapa ulasan manis dari pelanggan kami.</p>
+      </div>
+      <div class="testi-grid">
+        <figure class="testi">
+          <img src="assets/svg/ava-1.svg" alt="" />
+          <blockquote>“Enak banget dan lucu! Anak-anak suka semua.”</blockquote>
+          <figcaption>— Rina, Jakarta</figcaption>
+        </figure>
+        <figure class="testi">
+          <img src="assets/svg/ava-2.svg" alt="" />
+          <blockquote>“Packaging rapi, rasanya konsisten. Repeat order!”</blockquote>
+          <figcaption>— Andi, Depok</figcaption>
+        </figure>
+        <figure class="testi">
+          <img src="assets/svg/ava-3.svg" alt="" />
+          <blockquote>“Harga ramah, kualitas premium. Recommended.”</blockquote>
+          <figcaption>— Siska, Tangerang</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section class="feedback">
+    <section id="kritik-saran" class="container section contact">
+      <div class="section-head">
         <h2>Kritik & Saran</h2>
-        <form onsubmit="sendFeedback(event)">
-            <textarea placeholder="Tulis kritik dan saran Anda..." required></textarea>
-            <button type="submit">Kirim</button>
-        </form>
+        <p>Suara kamu penting buat kami. Silakan kirim masukan ya!</p>
+      </div>
+      <form class="contact-form" onsubmit="return false;">
+        <label>
+          Nama
+          <input id="fb-name" type="text" placeholder="Nama kamu" required>
+        </label>
+        <label>
+          Email (opsional)
+          <input id="fb-email" type="email" placeholder="email@contoh.com">
+        </label>
+        <label class="full">
+          Pesan
+          <textarea id="fb-message" rows="4" placeholder="Tulis kritik/saran..."></textarea>
+        </label>
+        <button id="send-feedback" class="btn btn-primary">Kirim</button>
+        <p class="small muted">*Form ini demo (front-end only). Akan membuka draft email.</p>
+      </form>
     </section>
 
-    <footer>
-        <button onclick="checkout()">Checkout</button>
-        <p>&copy; 2025 Blissful Bites</p>
-    </footer>
+    <section id="kontak" class="container section address">
+      <div class="card address-card">
+        <h2>Alamat Toko</h2>
+        <p>Jl. Bersama ke arah yang lebih baik baik RT 00 RW 01</p>
+        <div class="cta">
+          <a id="whatsapp-btn" href="#" class="btn btn-primary">Checkout via WhatsApp</a>
+          <button class="btn btn-ghost open-cart">Lihat Keranjang</button>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container foot">
+      <p>© <span id="year"></span> Blissful Bites — Made with ♡</p>
+      <a href="#" class="back-to-top" aria-label="Kembali ke atas">↑</a>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" aria-hidden="true" aria-label="Keranjang Belanja" role="dialog">
+    <div class="cart-inner">
+      <header class="cart-head">
+        <h3>Keranjang</h3>
+        <button class="icon close-cart" aria-label="Tutup">✕</button>
+      </header>
+      <ul class="cart-items"></ul>
+      <div class="cart-foot">
+        <div class="totals">
+          <span>Total</span><strong class="total-amount">Rp0</strong>
+        </div>
+        <button class="btn btn-primary checkout">Checkout</button>
+        <button class="btn btn-ghost clear-cart">Bersihkan</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
 </body>
 </html>
